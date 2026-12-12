@@ -1,2 +1,2 @@
 # secplus-pbq  
-Practice on a few CompTIA Security+ performance based questions.  
+Practice on how to solve CompTIA Security+ performance based questions.  
